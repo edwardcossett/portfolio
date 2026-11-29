@@ -4,6 +4,10 @@ import React, { useState, useEffect } from 'react';
 import { data } from '@/lib/data';
 import Image from 'next/image';
 
+const GlitchText = ({ children }) => {
+  return <span className="relative">{children}</span>;
+};
+
 export default function Hero() {
   const [text, setText] = useState('');
   const [bootStatus, setBootStatus] = useState('INITIALIZING');
