@@ -33,7 +33,7 @@ export default function Hero() {
     "WORKBENCH_ENVIRONMENT: READY",
   ];
 
-  const [bootLogs, setBootLogs] = useState([]);
+  const [bootLogs, setBootLogs] = useState<string[]>([]);
   useEffect(() => {
     bootSequence.forEach((msg, idx) => {
       setTimeout(() => {
