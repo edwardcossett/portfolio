@@ -81,8 +81,8 @@ export default function Hero() {
           <span className="text-yellow-500">●</span>
           <span className="text-green-500">●</span>
         </div>
-        <div className="text-zinc-400">
-          fs > /usr/bin/portfolio/workbench
+        <div className="text-zinc-400 font-mono text-xs tracking-widest">
+          BOOT_COMPLETE
         </div>
         <div className="flex space-x-2">
           <span className="text-zinc-500">_</span>
