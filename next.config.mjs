@@ -4,11 +4,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-<<<<<<< HEAD
-};
-=======
   trailingSlash: true, // Required for GitHub Pages compatibility
-}
+};
 
 // Redirect all routes to index.html (SPA routing support)
 export async function redirects() {
@@ -29,6 +26,5 @@ export async function redirects() {
     },
   ]
 }
->>>>>>> 01f25fb0137d7a4122c8bb684bb883a42f829415
 
 export default nextConfig;
