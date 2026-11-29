@@ -46,7 +46,12 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.next'
+          path: '.next/static'
+
+      - name: Upload Next.js output
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.next/dynamic*'
 
       - name: Deploy to GitHub Pages
         id: deployment
