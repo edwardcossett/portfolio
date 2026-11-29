@@ -48,7 +48,7 @@ export default function Hero() {
         <div className="flex space-x-2">
           <span>●</span><span>●</span><span>●</span>
         </div>
-        <div>fs > /usr/bin/portfolio/workbench</div>
+        <div>{`fs > /usr/bin/portfolio/workbench`}</div>
       </div>
 
       <div className="max-w-4xl w-full text-center space-y-8">
