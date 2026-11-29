@@ -53,6 +53,16 @@ jobs:
         with:
           path: '.next/dynamic*'
 
+      - name: Upload server components
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.next/server'
+
+      - name: Upload pages data
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.next/pages'
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
