@@ -1,0 +1,271 @@
+{
+  "personal_info": {
+    "name": "EDWARD COSSETT",
+    "phone": null,
+    "email": null,
+    "location": "Redwater, TX",
+    "linkedin": "https://www.linkedin.com/in/edward-cossett-352892a6/",
+    "title": "Intelligent Automation Engineer | Agentic Systems, AI Workflows & Browser Automation | Security-Focused"
+  },
+  "summary": "Intelligent Automation Engineer with 7+ years of experience designing secure, scalable automation across IT, compliance, and business operations. My career evolved from IT infrastructure and system monitoring into enterprise RPA, API design, and database architecture. Today, that broad foundation drives my focus on building modern, custom AI automation solutions. I specialize in bridging legacy business processes with code-first, developer-driven architecture. Recently, I've been leveraging JavaScript, Python, Browserbase, and custom API orchestration to replace rigid low-code automations with dynamic web scripts exposed via secure endpoints that cross-functional teams can call on demand. By applying agentic AI design to accelerate my development and testing lifecycle, I rapidly build and deploy resilient production systems that handle complex state logic, bypass anti-scraping barriers, and scale enterprise-wide. I view automation not just as a tool for operational efficiency, but as a strategic lever to improve system reliability and mitigate cybersecurity risks enabling teams to move faster, respond more intelligently, and work securely.",
+  "experience": [
+    {
+      "company": "Harbor Compliance",
+      "roles": [
+        {
+          "title": "Intelligent Automation Engineer II - Agentic Ops",
+          "dates": "June 2026 - Present",
+          "achievements": [
+            "Supported Enterprise Automation Pivot: Worked closely with cross-functional partners to transition workflows into Agentic Ops, building new automations and porting legacy scripts to the JavaScript + Browserbase architecture.",
+            "Adopted Modern Web Automation: Rapidly upskilled in JavaScript and cloud-browser infrastructure (Browserbase), shifting the team's core stack away from rigid low-code platforms toward dynamic, code-first automation.",
+            "Exposed Scalable API Endpoints: Built and deployed API interfaces for Browserbase workflows, enabling internal systems and cross-functional teams across the business to programmatically trigger automations.",
+            "Bypassed Legacy Constraints: Leveraged advanced browser orchestration and agentic logic to successfully rebuild and restore critical automations previously blocked by bot detection, CAPTCHAs, and complex anti-scraping protections.",
+            "Scaled Engineering Velocity: Streamlined the end-to-end lifecycle for agentic-delivered tools, establishing standardized patterns to accelerate how autonomous agents build, test, and deploy enterprise workflows.",
+            "System Maintenance & Targeted Modernization: Maintained operational uptime across legacy RPA systems while selectively migrating fragile, failing, or update-heavy automations to the new JavaScript + Browserbase framework."
+          ]
+        },
+        {
+          "title": "Intelligent Automation Engineer II",
+          "dates": "March 2025 - June 2026",
+          "achievements": [
+            "Managed Enterprise RPA Infrastructure: Maintained and administered Fortra Automate systems, managing day-to-day platform health, job scheduling, and operational continuity across production environments.",
+            "Optimized & Refactored Workflows: Analyzed existing RPA architecture to streamline execution paths, increasing total automation capacity and operational efficiency for high-volume enterprise tasks.",
+            "Expanded Integration & Low-Code Capabilities: Integrated n8n, Jotform, and Appian into core business processes, expanding the company's toolset across low-code development, web forms, and workflow orchestration.",
+            "Maintained End-to-End Reliability: Executed dual responsibilities of platform administrator and RPA developer, maintaining legacy automation stability while engineering cross-platform workflow updates."
+          ]
+        },
+        {
+          "title": "RPA Developer II",
+          "dates": "January 2023 - March 2025",
+          "achievements": [
+            "Engineered & Optimized ETL Pipelines: Partnered with infrastructure teams to streamline database integration and download processes, accelerating data throughput across core enterprise applications.",
+            "Refactored Unstable Scrapers to Database Integrations: Re-architected high-risk web scrapers into reliable, direct-to-database interfaces across multiple critical workflows, drastically improving data accuracy and processing speed.",
+            "Integrated Custom Scripts with Legacy RPA: Extended core RPA software functionality by writing custom Python and shell scripts to handle complex data transformations and API interactions.",
+            "Initiated Platform Administration: Assumed primary operational oversight and administrative management of the Fortra Automate (RPA) enterprise environment.",
+            "Drove Cross-Functional Automation: Led key operational initiatives across business units to identify, design, and deploy automated solutions that eliminated manual overhead."
+          ]
+        },
+        {
+          "title": "RPA Developer I",
+          "dates": "August 2021 - January 2023",
+          "summary": "Automated processes such as web scraping and online form filling for our clients",
+          "achievements": [
+            "Developed scalable, secure automations using RPA tools, scripting, APIs, and databases to replace manual and error-prone processes.",
+            "Transitioned legacy web scraping tasks to API/database integrations for improved reliability; used Python to avoid bot detection when scraping was necessary.",
+            "Identified and resolved bugs in RPA logic; built queries and alerts to proactively detect and report automation issues.",
+            "Tested vendor updates for breaking changes to prevent downtime; collaborated with teams to pause risky rollouts.",
+            "Advocated for cybersecurity best practices and designed database structures enabling independent, rapid automation deployment."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Technologix Group LLC",
+      "location": "Ruston, Louisiana",
+      "roles": [
+        {
+          "title": "Automation Engineer",
+          "dates": "June 2019 - May 2021",
+          "achievements": [
+            "Identified areas within the business that needed improvements regarding monitoring and automation to better serve our clients proactively.",
+            "Tested, implemented, and documented new automation using various tools & scripting languages. Informed others of changes.",
+            "Ensured our RMM environment was functioning optimally.",
+            "Reviewed and ensured that patches being deployed would not cause downtime for our clients due to bugs or issues.",
+            "Reduced ticket noise by optimizing monitoring to proactively repair the issue or generate actionable alerts.",
+            "Collaborated with co-workers, vendors, and consultants to achieve the above goals and other goals as needed."
+          ]
+        },
+        {
+          "title": "IT Intern",
+          "dates": "March 2018 - May 2019",
+          "summary": "Learned how MSPs operate and support our clients.",
+          "achievements": [
+            "Introduced to networking basics, setup a networking lab, and debugged issues with the configuration.",
+            "Performed onboardings & offboardings of employees for our clients. This included hardware installation, imaging, creation of accounts, setup, and delivery to the client.",
+            "Responded to and assisted users with tickets relating to IT issues.",
+            "Introduced to Automation within our RMM and began to learn and assist with creating new automation."
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Agentic Ops Migration & API Orchestration",
+      "role": "Intelligent Automation Engineer II - Agentic Ops @ Harbor Compliance",
+      "dates": "June 2026 - Present",
+      "location": "Remote",
+      "description": "Collaborated cross-functionally to transition enterprise automation away from legacy low-code platforms into a modern Agentic Ops model, turning custom web scripts into shared, enterprise-grade capabilities.",
+      "highlights": [
+        "Development Velocity via AI: Applied foundational agentic principles from my AI Intensive Project on the development side, utilizing AI-assisted engineering workflows to rapidly design, test, and refactor complex web scripts.",
+        "Modern Stack Adoption: Upskilled in JavaScript and cloud-browser infrastructure (Browserbase) to build reliable, code-first web automations capable of handling complex interactions.",
+        "Secure API Integration: Co-engineered secure API endpoints that allow our team and external business units to programmatically trigger automations and receive structured execution results back in real time."
+      ],
+      "technologies": ["JavaScript", "Browserbase", "API Orchestration", "Agentic AI"],
+      "link": ""
+    },
+    {
+      "name": "AI Intensive Project",
+      "role": "Intelligent Automation Engineer II @ Harbor Compliance",
+      "dates": "October 2025 - December 2025",
+      "location": "Remote",
+      "description": "Researched, tested, and benchmarked Natural Language Processing (NLP) based web automation tools and AI-assisted development tools against traditional RPA.",
+      "highlights": [
+        "Learned about core AI concepts such as prompt engineering, meta prompting, and Agentic AI.",
+        "Researched Natural Language Processing (NLP) based web automation tools.",
+        "Tested NLP-Based tools and AI-assisted development tools for web automation and compared them against traditional RPA."
+      ],
+      "technologies": ["n8n", "Airtop", "Browserbase", "Skyvern", "ChatGPT", "Gemini"],
+      "link": ""
+    },
+    {
+      "name": "Optimize RPA Processing Speed",
+      "role": "RPA Developer II @ Harbor Compliance",
+      "dates": "",
+      "location": "Remote",
+      "description": "Partnered with Fortra and re-architected workflow logic, state agency integrations, and agent capacity to scale daily throughput from ~5,000 jobs to 35,000 jobs.",
+      "highlights": [
+        "Shifted Automate workflow logic out to the tasks, cutting minutes of added delay per loop down to seconds and eliminating daily/weekly reboots.",
+        "Swapped state agency integrations over to API and database connections as available (4 API states and 5 database states).",
+        "Added additional agents to increase capacity, supporting an increase from ~5k jobs/day to 35k jobs/day."
+      ],
+      "technologies": ["Fortra Automate", "APIs", "Databases"],
+      "link": ""
+    },
+    {
+      "name": "RPA Database for Rapid and Scalable Automation",
+      "role": "RPA Developer II @ Harbor Compliance",
+      "dates": "",
+      "location": "Remote",
+      "description": "Designed a dedicated RPA database and Metabase reporting pipeline to decouple automation job scheduling and deployment from software development team dependencies.",
+      "highlights": [
+        "Designed an exclusive RPA automation database eliminating dependencies on the software development team for new features.",
+        "Created Metabase reports to generate recurring jobs every 12 hours alongside on-demand job creation through other integrations.",
+        "Enabled full end-to-end RPA team control, monitoring, and rapid deployment of new operational automations."
+      ],
+      "technologies": ["Database Design", "Metabase", "Fortra Automate", "APIs"],
+      "link": ""
+    },
+    {
+      "name": "SentinelOne (Antivirus) Restart Automation",
+      "role": "Automation Engineer @ Technologix Group",
+      "dates": "",
+      "location": "Ruston, LA, USA",
+      "description": "Built an automated remediation and ticketing workflow to resolve unresponsive SentinelOne agents without requiring safe-mode reinstalls.",
+      "highlights": [
+        "Researched agent restart failures with SentinelOne support and engineered a multi-step workaround minimizing or eliminating machine reboots.",
+        "Automated ticket creation, standard restart attempts, workaround restart attempts, evening reboot scheduling prompts, result logging, and automatic ticket closure upon resolution."
+      ],
+      "technologies": ["RMM Automation", "Scripting", "SentinelOne"],
+      "link": ""
+    },
+    {
+      "name": "Unifi & Meraki Monitoring",
+      "role": "Automation Engineer @ Technologix Group",
+      "dates": "",
+      "location": "Ruston, LA, USA",
+      "description": "Replaced noisy email alerts with automated API polling and database-backed RMM monitors for UniFi and Meraki network devices.",
+      "highlights": [
+        "Integrated with UniFi and Meraki APIs to pull device name, IP/MAC addresses, last portal check-in, firmware version, and pending updates.",
+        "Built PowerShell scripts running every 5 minutes to insert device telemetry into the ConnectWise Automate database for actionable alerting and ticketing."
+      ],
+      "technologies": ["PowerShell", "UniFi API", "Meraki API", "ConnectWise Automate", "Databases"],
+      "link": ""
+    },
+    {
+      "name": "Windows 10 Build Upgrade Automation",
+      "role": "Automation Engineer @ Technologix Group",
+      "dates": "",
+      "location": "Ruston, LA, USA",
+      "description": "Overhauled an existing consultant PowerShell script to reliably automate Windows 10 feature build upgrades across client endpoints.",
+      "highlights": [
+        "Debugged failure logs and refactored the PowerShell upgrade script to resolve pre-upgrade blockers and prevent client machine disruptions.",
+        "Increased rollout success rates from ~10% with the stock script to 80–85%+ across client environments."
+      ],
+      "technologies": ["PowerShell", "ConnectWise Automate", "Windows 10"],
+      "link": ""
+    },
+    {
+      "name": "Campus Beat - Capstone Project",
+      "role": "Cyber Engineering Student @ Louisiana Tech University",
+      "dates": "March 2019 - May 2019",
+      "location": "Ruston, LA, USA",
+      "description": "Built a distributed edge computer-vision pipeline and secure VPN networking infrastructure to monitor campus foot traffic and generate real-time security alerts.",
+      "highlights": [
+        "Built motion-triggered Python scripts on edge hardware paired with custom VPN tunnels and a self-hosted Windows Server for secure image collection.",
+        "Implemented computer vision and object detection models to count pedestrians and feed an interactive Python heatmap UI.",
+        "Developed an automated threat-alerting framework demonstrating real-time visual security alerts."
+      ],
+      "technologies": ["Python", "Computer Vision", "VPN", "Windows Server", "Edge Hardware"],
+      "link": ""
+    }
+  ],
+  "skills": {
+    "tools": [
+      "Browserbase",
+      "JavaScript",
+      "Playwright",
+      "Git/Github",
+      "PowerShell",
+      "Python",
+      "RPA",
+      "Appian",
+      "MySQL",
+      "MS SQL",
+      "Claude Code",
+      "Generative AI Tools",
+      "Agentic AI Tools",
+      "n8n",
+      "2captcha",
+      "Proxies"
+    ],
+    "technical_skills": [
+      "API Integration",
+      "Web Scraping",
+      "Low-Code Development",
+      "ETL Pipeline Development",
+      "Cloud-Browser Infrastructure",
+      "RPA Platform Administration",
+      "Workflow Refactoring",
+      "Scalable Automation Architecture",
+      "Database Design",
+      "Agentic Coding",
+      "Technical Documentation",
+      "Process Improvement",
+      "Stealth Browser Automation",
+      "Cybersecurity Fundamentals"
+    ],
+    "soft_skills": [
+      "Cross-functional Collaboration",
+      "Stakeholder Management",
+      "Problem Solving",
+      "Adaptability",
+      "Root Cause Analysis"
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "education": {
+    "institution": "Louisiana Tech University",
+    "degree": "Bachelor of Science (BS), Cyber Engineering",
+    "dates": "September 2014 - May 2019",
+    "coursework": [
+      "Computer Network Security",
+      "Computer Networks",
+      "Wireless & Mobile Security",
+      "Cyber Law",
+      "Digital Forensics & Cyber Crime",
+      "Theory of Cyber Science",
+      "Reverse Engineering",
+      "Software Engineering",
+      "Engineering Problem Solving I - III",
+      "Technical Writing",
+      "Technical Presentations"
+    ]
+  },
+  "certifications": [
+    "Fortra Automate Plus/Ultimate Certified Workflow Developer",
+    "Fortra Automate Desktop Certified Workflow Developer"
+  ]
+}
