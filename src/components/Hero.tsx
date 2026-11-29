@@ -4,24 +4,16 @@ import React, { useState, useEffect } from 'react';
 import { data } from '@/lib/data';
 import Image from 'next/image';
 
+const GlitchText = ({ children }) => {
+  return <span className="relative">{children}</span>;
+};
+
 export default function Hero() {
   const [text, setText] = useState('');
-  const [bootStatus, setBootStatus] = useState('INITIALIZING');
-  const [bootLogs, setBootLogs] = useState<string[]>([]);
   const full_text = data.personal_info.title;
+  const bootStatus = 'READY';
 
   useEffect(() => {
-    // Typing effect for title
-    let i = 0;
-    const timer = setInterval(() => {
-      if (i <= full_text.length) {
-        setText(full_text.slice(0, i));
-        i++;
-      } else {
-        clearInterval(timer);
-      }
-    }, 30);
-
     // Boot sequence
     const bootSequence = [
       "SYSTEM_CHECK: OK",
@@ -38,7 +30,6 @@ export default function Hero() {
         setBootLogs(prev => [...prev, bootSequence[bootIdx]]);
         bootIdx++;
       } else {
-        setBootStatus('READY');
         clearInterval(bootTimer);
 
         // Start processing logs
@@ -57,18 +48,29 @@ export default function Hero() {
             setBootLogs(prev => [...prev, `[PROC] ${processingSequence[procIdx]}`]);
             procIdx++;
           } else {
-            setBootStatus('OPERATIONAL');
             clearInterval(procTimer);
           }
         }, 1200);
       }
     }, 600);
 
+    let i = 0;
+    const timer = setInterval(() => {
+      if (i < full_text.length) {
+        setText(full_text.slice(0, i + 1));
+        i++;
+      } else {
+        clearInterval(timer);
+      }
+    }, 30);
+
     return () => {
       clearInterval(timer);
       clearInterval(bootTimer);
     };
   }, []);
+
+  const [bootLogs, setBootLogs] = useState<string[]>([]);
 
   return (
     <section className="min-h-screen flex flex-col justify-center items-center px-4 border-b border-white/10 relative overflow-hidden">
@@ -111,38 +113,24 @@ export default function Hero() {
             alt="Profile Picture"
             width={150}
             height={150}
-            className="rounded border border-white/10 group-hover:border-accent-cyan/50 transition-colors"
+            className="rounded border border-white/10 group-hover:border-accent-cyan/50 transition-colors object-cover"
+            priority
           />
         </div>
 
-          {/* Terminal Window Header */}
-          <div className="bg-zinc-900 px-4 py-1 border-b border-white/10 flex justify-between items-center">
-            <div className="flex items-center space-x-2 text-xs font-mono text-accent-emerald uppercase tracking-widest">
-              <span className="text-zinc-400">|</span>
-              <span>Summary.log</span>
-            </div>
-            <div className="flex space-x-1.5">
-              <div className="w-2 h-2 rounded-full bg-red-500/50"></div>
-              <div className="w-2 h-2 rounded-full bg-yellow-500/50"></div>
-              <div className="w-2 h-2 rounded-full bg-green-500/50"></div>
-            </div>
-          </div>
+        <p className="text-zinc-300 text-lg leading-relaxed font-mono">
+          {data.summary}
+        </p>
 
-          <div className="p-6">
-            <p className="text-zinc-300 text-lg leading-relaxed font-mono">
-              {data.summary}
-            </p>
-            {bootLogs.length > 0 && (
-              <div className="mt-4 pt-4 border-t border-white/5 font-mono text-xs text-accent-cyan/70">
-                {bootLogs.map((log, index) => (
-                  <div key={index} className="mb-1">
-                    <span className="text-zinc-500">[{new Date().toLocaleTimeString()}]</span> {log}
-                  </div>
-                ))}
+        {bootLogs.length > 0 && (
+          <div className="mt-4 p-2 border-t border-white/5 font-mono text-xs text-accent-cyan/70">
+            {bootLogs.map((log, idx) => (
+              <div key={idx} className="mb-1">
+                <span className="text-zinc-500">[{new Date().toLocaleTimeString()}]</span> {log}
               </div>
-            )}
+            ))}
           </div>
-        </div>
+        )}
 
         <div className="pt-8">
           <a
@@ -161,4 +149,3 @@ export default function Hero() {
     </section>
   );
 }
-"

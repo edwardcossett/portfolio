@@ -11,8 +11,13 @@ export type Project = {
 export type ResumeData = {
   personal_info: {
     name: string;
+<<<<<<< HEAD
     phone: string;
     email: string;
+=======
+    phone?: string | null;
+    email?: string | null;
+>>>>>>> 01f25fb0137d7a4122c8bb684bb883a42f829415
     location: string;
     linkedin: string;
     title: string;
