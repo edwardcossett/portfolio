@@ -35,15 +35,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Next.js app for static export
+      - name: Build Next.js static export
         env:
           NEXT_TELEMETRY_DISABLED: 1
+          # Project pages live at /<repo>/, so assets and links need that prefix.
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
         run: npm run build
 
-      - name: Upload Next.js output for GitHub Pages
+      - name: Disable Jekyll processing
+        run: touch out/.nojekyll
+
+      - name: Upload static export
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: out
 
       - name: Deploy to GitHub Pages
         id: deployment

@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { data } from '@/lib/data';
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export default function Home() {
   const { personal_info, summary } = data;
 
@@ -52,7 +54,7 @@ export default function Home() {
             <div className="absolute -inset-1 bg-gradient-to-r from-[var(--accent-color)] to-[var(--border-color)] rounded-lg blur opacity-40 group-hover:opacity-75 transition duration-300"></div>
             <div className="relative w-36 h-36 md:w-44 md:h-44 rounded-lg overflow-hidden border-2 border-[var(--accent-color)] bg-slate-900 shadow-2xl">
               <img 
-                src="/profile-pic.png" 
+                src={`${basePath}/profile-pic.png`} 
                 alt={personal_info.name} 
                 className="w-full h-full object-cover filter contrast-110"
               />

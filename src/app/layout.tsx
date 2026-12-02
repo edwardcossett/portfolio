@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import './globals.css';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { Providers } from '@/components/Providers';
@@ -20,10 +21,10 @@ export default function RootLayout({
           <nav className="fixed top-0 w-full z-50 bg-[var(--background)]/80 backdrop-blur-md border-b border-[var(--border-color)]">
             <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-end">
               <div className="flex items-center space-x-6 text-sm font-mono">
-                <a href="/" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Home</a>
-                <a href="/experience" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Experience</a>
-                <a href="/projects" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Projects</a>
-                <a href="/skills" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Skills</a>
+                <Link href="/" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Home</Link>
+                <Link href="/experience" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Experience</Link>
+                <Link href="/projects" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Projects</Link>
+                <Link href="/skills" className="text-[var(--text-muted)] hover:text-[var(--accent-color)] transition-colors">Skills</Link>
                 <div className="pl-4 border-l border-[var(--border-color)]">
                   <ThemeToggle />
                 </div>

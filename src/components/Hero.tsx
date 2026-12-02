@@ -109,7 +109,7 @@ export default function Hero() {
         <div className="max-w-xs mx-auto mb-8 p-2 border border-white/20 bg-surface/20 backdrop-blur-sm rounded-lg relative group">
           <div className="absolute -top-2 -right-2 px-2 py-1 bg-accent-cyan text-black font-mono text-[10px] z-20">USER_AUTH: VERIFIED</div>
           <Image
-            src="/assets/profile-pic.png"
+            src="/profile-pic.png"
             alt="Profile Picture"
             width={150}
             height={150}
