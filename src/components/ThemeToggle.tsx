@@ -26,14 +26,14 @@ export function ThemeToggle() {
     <button
       onClick={toggleTheme}
       className={`relative inline-flex h-8 w-16 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-300 ease-in-out focus:outline-none ${
-        isDark ? 'bg-tech-red shadow-[0_0_12px_rgba(203,51,59,0.5)]' : 'bg-tech-blue shadow-[0_0_12px_rgba(0,48,135,0.5)]'
+        isDark ? 'bg-tech-red shadow-[0_0_12px_rgba(203,51,59,0.5)]' : 'bg-[var(--accent-color)] shadow-[0_0_12px_rgba(0,48,135,0.5)]'
       }`}
       aria-label="Toggle theme"
     >
       <span className="sr-only">Toggle theme</span>
       <span
         className={`pointer-events-none flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-md transform ring-0 transition duration-300 ease-in-out ${
-          isDark ? 'translate-x-8 text-tech-red' : 'translate-x-0 text-tech-blue'
+          isDark ? 'translate-x-8 text-tech-red' : 'translate-x-0 text-[var(--accent-color)]'
         }`}
       >
         {isDark ? <Moon className="w-3.5 h-3.5" /> : <Sun className="w-3.5 h-3.5" />}

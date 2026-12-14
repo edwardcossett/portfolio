@@ -25,6 +25,9 @@
   --accent-gradient: linear-gradient(135deg, #003087 0%, #1d4ed8 100%);
   --text-main: #0f172a;
   --text-muted: #334155;
+  --chip-bg: rgba(0, 48, 135, 0.07);
+  --chip-border: rgba(0, 48, 135, 0.22);
+  --chip-text: #0f172a;
 }
 
 [data-theme='dark'] {
@@ -36,6 +39,9 @@
   --accent-gradient: linear-gradient(135deg, #CB333B 0%, #ef4444 100%);
   --text-main: #f8fafc;
   --text-muted: #cbd5e1;
+  --chip-bg: rgba(203, 51, 59, 0.12);
+  --chip-border: rgba(203, 51, 59, 0.35);
+  --chip-text: #f8fafc;
 }
 
 .dark {
@@ -47,6 +53,9 @@
   --accent-gradient: linear-gradient(135deg, #CB333B 0%, #ef4444 100%);
   --text-main: #f8fafc;
   --text-muted: #cbd5e1;
+  --chip-bg: rgba(203, 51, 59, 0.12);
+  --chip-border: rgba(203, 51, 59, 0.35);
+  --chip-text: #f8fafc;
 }
 
 @layer base {
