@@ -33,11 +33,11 @@ export default function Projects() {
                     <Link
                       href="/"
                       className="text-[var(--accent-color)] hover:underline"
-                      title="Déjà vu... a glitch in the Matrix. This project is the site you're already on — clicking loops you back to the home page."
+                      title="// A glitch in the Matrix: this project is the site you're already on. Clicking opens the home page."
                     >
                       ↻ View Project (Déjà Vu)
                     </Link>
-                    <p className="mt-1 text-xs text-[var(--accent-color)] italic">
+                    <p className="mt-1 text-xs text-[var(--accent-color)] italic md:hidden">
                       // A glitch in the Matrix: this project is the site you&apos;re already on. Clicking opens the home page.
                     </p>
                   </>
