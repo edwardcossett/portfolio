@@ -1,4 +1,4 @@
-import resumeData from '../../assets/resume_data.json';
+import resumeData from '../data/resume_data.json';
 
 export type Project = {
   name: string;
@@ -6,6 +6,7 @@ export type Project = {
   technologies: string[];
   role: string;
   link?: string;
+  selfReferencing?: boolean;
 };
 
 export type ResumeData = {

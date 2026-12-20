@@ -91,6 +91,23 @@
   ],
   "projects": [
     {
+      "name": "Personal Portfolio Website",
+      "role": "Personal Project",
+      "dates": "November 2026 - Present",
+      "location": "Texas, USA",
+      "description": "Built a personal engineering portfolio website with AI-assisted coding (OpenCode) and deployed it on GitHub Pages to showcase my background, projects, and technical skills while continuing to refine and add features.",
+      "highlights": [
+        "Built my engineering portfolio with AI-assisted coding (OpenCode) and deployed it on GitHub Pages to showcase my background, projects, and technical skills; refining and adding features as I go.",
+        "Local build (Ollama): Gemma 4 and Qwen 3.5 for most of the work.",
+        "Debugging (expanded context window): Gemini 3.5 Flash Lite and DeepSeek V4.1 Flash.",
+        "Live site: https://edwardcossett.github.io/portfolio/",
+        "Repo: https://github.com/edwardcossett/portfolio"
+      ],
+      "technologies": ["Next.js", "TypeScript", "Tailwind CSS", "GitHub Pages", "OpenCode", "Ollama", "Gemma 4", "Qwen 3.5", "Gemini 3.5 Flash Lite", "DeepSeek V4.1 Flash"],
+      "link": "https://edwardcossett.github.io/portfolio/",
+      "selfReferencing": true
+    },
+    {
       "name": "Agentic Ops Migration & API Orchestration",
       "role": "Intelligent Automation Engineer II - Agentic Ops @ Harbor Compliance",
       "dates": "June 2026 - Present",

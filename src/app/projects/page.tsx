@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { data } from '@/lib/data';
 
 export default function Projects() {
@@ -27,7 +28,22 @@ export default function Projects() {
                 ))}
               </div>
               <div className="text-sm text-[var(--text-muted)]">
-                {project.link && <a href={project.link} className="text-[var(--accent-color)] hover:underline" target="_blank" rel="noopener noreferrer">View Project</a>}
+                {project.selfReferencing ? (
+                  <>
+                    <Link
+                      href="/"
+                      className="text-[var(--accent-color)] hover:underline"
+                      title="Déjà vu... a glitch in the Matrix. This project is the site you're already on — clicking loops you back to the home page."
+                    >
+                      ↻ View Project (Déjà Vu)
+                    </Link>
+                    <p className="mt-1 text-xs text-[var(--text-muted)] italic">
+                      // A glitch in the Matrix: this project is the site you&apos;re already on. Clicking opens the home page.
+                    </p>
+                  </>
+                ) : (
+                  project.link && <a href={project.link} className="text-[var(--accent-color)] hover:underline" target="_blank" rel="noopener noreferrer">View Project</a>
+                )}
               </div>
             </div>
           ))}
