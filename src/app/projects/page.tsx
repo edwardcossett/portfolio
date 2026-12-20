@@ -37,7 +37,7 @@ export default function Projects() {
                     >
                       ↻ View Project (Déjà Vu)
                     </Link>
-                    <p className="mt-1 text-xs text-[var(--text-muted)] italic">
+                    <p className="mt-1 text-xs text-[var(--accent-color)] italic">
                       // A glitch in the Matrix: this project is the site you&apos;re already on. Clicking opens the home page.
                     </p>
                   </>
