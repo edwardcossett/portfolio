@@ -92,6 +92,7 @@
   "projects": [
     {
       "name": "Personal Portfolio Website",
+      "slug": "personal-portfolio-website",
       "role": "Personal Project",
       "dates": "November 2026 - Present",
       "location": "Texas, USA",
@@ -109,6 +110,7 @@
     },
     {
       "name": "Agentic Ops Migration & API Orchestration",
+      "slug": "agentic-ops-migration-api-orchestration",
       "role": "Intelligent Automation Engineer II - Agentic Ops @ Harbor Compliance",
       "dates": "June 2026 - Present",
       "location": "Remote",
@@ -123,6 +125,7 @@
     },
     {
       "name": "AI Intensive Project",
+      "slug": "ai-intensive-project",
       "role": "Intelligent Automation Engineer II @ Harbor Compliance",
       "dates": "October 2025 - December 2025",
       "location": "Remote",
@@ -137,6 +140,7 @@
     },
     {
       "name": "Optimize RPA Processing Speed",
+      "slug": "optimize-rpa-processing-speed",
       "role": "RPA Developer II @ Harbor Compliance",
       "dates": "",
       "location": "Remote",
@@ -151,6 +155,7 @@
     },
     {
       "name": "RPA Database for Rapid and Scalable Automation",
+      "slug": "rpa-database-for-rapid-and-scalable-automation",
       "role": "RPA Developer II @ Harbor Compliance",
       "dates": "",
       "location": "Remote",
@@ -165,6 +170,7 @@
     },
     {
       "name": "SentinelOne (Antivirus) Restart Automation",
+      "slug": "sentinelone-restart-automation",
       "role": "Automation Engineer @ Technologix Group",
       "dates": "",
       "location": "Ruston, LA, USA",
@@ -178,6 +184,7 @@
     },
     {
       "name": "Unifi & Meraki Monitoring",
+      "slug": "unifi-meraki-monitoring",
       "role": "Automation Engineer @ Technologix Group",
       "dates": "",
       "location": "Ruston, LA, USA",
@@ -191,6 +198,7 @@
     },
     {
       "name": "Windows 10 Build Upgrade Automation",
+      "slug": "windows-10-build-upgrade-automation",
       "role": "Automation Engineer @ Technologix Group",
       "dates": "",
       "location": "Ruston, LA, USA",
@@ -204,6 +212,7 @@
     },
     {
       "name": "Campus Beat - Capstone Project",
+      "slug": "campus-beat-capstone-project",
       "role": "Cyber Engineering Student @ Louisiana Tech University",
       "dates": "March 2019 - May 2019",
       "location": "Ruston, LA, USA",

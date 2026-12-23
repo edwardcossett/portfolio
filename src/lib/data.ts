@@ -2,9 +2,13 @@ import resumeData from '../data/resume_data.json';
 
 export type Project = {
   name: string;
+  slug: string;
   description: string;
   technologies: string[];
   role: string;
+  dates?: string;
+  location?: string;
+  highlights?: string[];
   link?: string;
   selfReferencing?: boolean;
 };

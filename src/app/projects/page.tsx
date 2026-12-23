@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { data } from '@/lib/data';
 
 export default function Projects() {
@@ -13,10 +14,17 @@ export default function Projects() {
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {projects.map((project, idx) => (
-            <div key={idx} className="workbench-card p-6 rounded-xl">
-              <h2 className="text-2xl font-bold mb-2 group-hover:text-[var(--accent-color)] transition">{project.name}</h2>
-              <div className="text-sm font-semibold text-[var(--chip-text)] bg-[var(--chip-bg)] px-3 py-1 rounded inline-block mb-2 border border-[var(--chip-border)]">
+          {projects.map((project) => (
+            <div key={project.slug} className="workbench-card group p-6 rounded-xl relative flex flex-col">
+              <h2 className="text-2xl font-bold mb-2 group-hover:text-[var(--accent-color)] transition">
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="after:absolute after:inset-0 focus:outline-none"
+                >
+                  {project.name}
+                </Link>
+              </h2>
+              <div className="text-sm font-semibold text-[var(--chip-text)] bg-[var(--chip-bg)] px-3 py-1 rounded inline-block mb-2 border border-[var(--chip-border)] self-start">
                 {project.role}
               </div>
               <p className="text-[var(--text-muted)] mb-4 text-sm">{project.description}</p>
@@ -27,23 +35,17 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
-              <div className="text-sm text-[var(--text-muted)]">
-                {project.selfReferencing ? (
-                  <>
-                    <Link
-                      href="/"
-                      className="text-[var(--accent-color)] hover:underline"
-                      title="// A glitch in the Matrix: this project is the site you're already on. Clicking opens the home page."
-                    >
-                      ↻ View Project (Déjà Vu)
-                    </Link>
-                    <p className="mt-1 text-xs text-[var(--accent-color)] italic md:hidden">
-                      // A glitch in the Matrix: this project is the site you&apos;re already on. Clicking opens the home page.
-                    </p>
-                  </>
-                ) : (
-                  project.link && <a href={project.link} className="text-[var(--accent-color)] hover:underline" target="_blank" rel="noopener noreferrer">View Project</a>
-                )}
+              <div className="relative z-10 mt-auto pt-4 flex items-center">
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="workbench-action workbench-action-primary group/details"
+                >
+                  View Details
+                  <ArrowRight
+                    className="w-3.5 h-3.5 transition-transform group-hover/details:translate-x-0.5"
+                    aria-hidden="true"
+                  />
+                </Link>
               </div>
             </div>
           ))}
