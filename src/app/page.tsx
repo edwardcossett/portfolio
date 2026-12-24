@@ -70,7 +70,7 @@ export default function Home() {
         </section>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         <Link href="/experience" className="p-6 workbench-card group block">
           <h3 className="text-lg font-bold mb-3 terminal-heading">Experience</h3>
           <p className="text-base leading-relaxed text-[var(--text-muted)]">
@@ -86,7 +86,13 @@ export default function Home() {
         <Link href="/skills" className="p-6 workbench-card group block">
           <h3 className="text-lg font-bold mb-3 terminal-heading">Skills</h3>
           <p className="text-base leading-relaxed text-[var(--text-muted)]">
-            Comprehensive breakdown of my tech stack, certifications, and core competencies.
+            Comprehensive breakdown of my tech stack and core competencies.
+          </p>
+        </Link>
+        <Link href="/education" className="p-6 workbench-card group block">
+          <h3 className="text-lg font-bold mb-3 terminal-heading">Education</h3>
+          <p className="text-base leading-relaxed text-[var(--text-muted)]">
+            Academic background, certifications, and technical credentials.
           </p>
         </Link>
       </div>

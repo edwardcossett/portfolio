@@ -11,10 +11,13 @@
   "experience": [
     {
       "company": "Harbor Compliance",
+      "slug": "harbor-compliance",
+      "location": "Remote",
       "roles": [
         {
           "title": "Intelligent Automation Engineer II - Agentic Ops",
           "dates": "June 2026 - Present",
+          "summary": "Ported legacy workflows to a JavaScript and Browserbase architecture and exposed them through secure API endpoints for cross-functional teams.",
           "achievements": [
             "Supported Enterprise Automation Pivot: Worked closely with cross-functional partners to transition workflows into Agentic Ops, building new automations and porting legacy scripts to the JavaScript + Browserbase architecture.",
             "Adopted Modern Web Automation: Rapidly upskilled in JavaScript and cloud-browser infrastructure (Browserbase), shifting the team's core stack away from rigid low-code platforms toward dynamic, code-first automation.",
@@ -27,6 +30,7 @@
         {
           "title": "Intelligent Automation Engineer II",
           "dates": "March 2025 - June 2026",
+          "summary": "Administered Fortra Automate, optimized high-volume workflows, and expanded low-code integrations with n8n, Jotform, and Appian.",
           "achievements": [
             "Managed Enterprise RPA Infrastructure: Maintained and administered Fortra Automate systems, managing day-to-day platform health, job scheduling, and operational continuity across production environments.",
             "Optimized & Refactored Workflows: Analyzed existing RPA architecture to streamline execution paths, increasing total automation capacity and operational efficiency for high-volume enterprise tasks.",
@@ -37,6 +41,7 @@
         {
           "title": "RPA Developer II",
           "dates": "January 2023 - March 2025",
+          "summary": "Modernized fragile scrapers into database and API integrations, extended RPA with custom scripting, and assumed platform administration.",
           "achievements": [
             "Engineered & Optimized ETL Pipelines: Partnered with infrastructure teams to streamline database integration and download processes, accelerating data throughput across core enterprise applications.",
             "Refactored Unstable Scrapers to Database Integrations: Re-architected high-risk web scrapers into reliable, direct-to-database interfaces across multiple critical workflows, drastically improving data accuracy and processing speed.",
@@ -48,7 +53,7 @@
         {
           "title": "RPA Developer I",
           "dates": "August 2021 - January 2023",
-          "summary": "Automated processes such as web scraping and online form filling for our clients",
+          "summary": "Built secure RPA automations for web scraping and online form filling while migrating legacy workflows to API and database integrations.",
           "achievements": [
             "Developed scalable, secure automations using RPA tools, scripting, APIs, and databases to replace manual and error-prone processes.",
             "Transitioned legacy web scraping tasks to API/database integrations for improved reliability; used Python to avoid bot detection when scraping was necessary.",
@@ -61,11 +66,13 @@
     },
     {
       "company": "Technologix Group LLC",
+      "slug": "technologix-group",
       "location": "Ruston, Louisiana",
       "roles": [
         {
           "title": "Automation Engineer",
           "dates": "June 2019 - May 2021",
+          "summary": "Designed proactive monitoring and automation improvements for MSP clients, managed the RMM environment, and reduced ticket noise.",
           "achievements": [
             "Identified areas within the business that needed improvements regarding monitoring and automation to better serve our clients proactively.",
             "Tested, implemented, and documented new automation using various tools & scripting languages. Informed others of changes.",
@@ -78,7 +85,7 @@
         {
           "title": "IT Intern",
           "dates": "March 2018 - May 2019",
-          "summary": "Learned how MSPs operate and support our clients.",
+          "summary": "Supported client IT operations and learned MSP workflows through onboarding, ticketing, networking, and early RMM automation.",
           "achievements": [
             "Introduced to networking basics, setup a networking lab, and debugged issues with the configuration.",
             "Performed onboardings & offboardings of employees for our clients. This included hardware installation, imaging, creation of accounts, setup, and delivery to the client.",
@@ -276,6 +283,7 @@
     "institution": "Louisiana Tech University",
     "degree": "Bachelor of Science (BS), Cyber Engineering",
     "dates": "September 2014 - May 2019",
+    "relatedProjectSlug": "campus-beat-capstone-project",
     "coursework": [
       "Computer Network Security",
       "Computer Networks",
@@ -291,7 +299,17 @@
     ]
   },
   "certifications": [
-    "Fortra Automate Plus/Ultimate Certified Workflow Developer",
-    "Fortra Automate Desktop Certified Workflow Developer"
+    {
+      "name": "Fortra Automate Plus/Ultimate Certified Workflow Developer",
+      "issuer": "Fortra",
+      "date": "",
+      "credentialUrl": ""
+    },
+    {
+      "name": "Fortra Automate Desktop Certified Workflow Developer",
+      "issuer": "Fortra",
+      "date": "",
+      "credentialUrl": ""
+    }
   ]
 }

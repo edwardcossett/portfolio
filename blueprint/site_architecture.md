@@ -23,15 +23,18 @@ A portfolio website for Edward Cossett, showcasing expertise in Agentic Ops, AI 
 ### 2. Project Portfolio (The "Workbench")
 - **Content:** Grid of project cards based on `projects` in `resume_data.json`.
 - **Component Design:**
-    - Card Title
+    - Card Title (links to `/projects/[slug]`)
     - Tech Stack Tags (e.g., `[Python]`, `[Browserbase]`)
     - Brief Description
-    - "View Case Study" button (leads to a detailed view or modal).
+    - "View Details" button
+- **Detail Page (`/projects/[slug]`):** Overview, highlights, technologies, primary project link, and a "Related Experience" section linking back to the matching company experience page when the project role references one.
 - **Interactivity:** Hover effects with glow accents (neon green/blue).
 
 ### 3. Experience Timeline
-- **Content:** Professional experience from `resume_data.json`.
-- **Design:** A vertical timeline with "node" points. Each node shows Company, Role, and key achievements.
+- **Content:** Professional experience from `resume_data.json`, including company slugs, locations, and concise one-line role summaries.
+- **Overview (`/experience`):** A vertical timeline with node markers. Each company card shows the company name, its date range(s), location, and a divided row per role with the role title, dates, and short summary, plus a "View Details" link. If a company has non-contiguous stints (e.g., returning after working elsewhere), the card displays separate date ranges and groups role rows under `Stint //` labels.
+- **Detail Page (`/experience/[slug]`):** A connected vertical role timeline with each role as a `workbench-card` containing the title, dates, summary, and full achievement list. If a company has multiple stints, roles are grouped into separate timeline segments labeled by stint with a dashed gap divider between them. Includes a "Related Projects" section linking to related project detail pages.
+- **Cross-Linking:** Project detail pages link back to their related company experience page.
 
 ### 4. Technical Toolkit (The "Gear")
 - **Content:** Skills from `resume_data.json`.
@@ -39,8 +42,10 @@ A portfolio website for Edward Cossett, showcasing expertise in Agentic Ops, AI 
 - **Interactivity:** Filterable categories (e.g., click "Tools" to show only tools).
 
 ### 5. Education & Credentials
-- **Content:** Education and Certifications from `resume_data.json`.
-- **Design:** Minimalist, high-contrast list.
+- **Route:** `/education` (nav label "Education"), linked from the home page card grid.
+- **Content:** `education` (institution, degree, dates, coursework) and `certifications` (name, issuer, date, optional credential URL) from `resume_data.json`.
+- **Design:** Workbench cards for academic background with coursework chips, certification rows with issuer metadata and conditional verify links, and a related capstone project card.
+- **Cross-Linking:** The education page links to the Campus Beat capstone project via `education.relatedProjectSlug`; the project detail page links back to `/education` via a "Related Education" section.
 
 ### 6. Contact & Footer
 - **Content:** Social links (LinkedIn, GitHub), contact email.

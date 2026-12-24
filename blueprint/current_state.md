@@ -1,7 +1,7 @@
 # Current State
 
 ## Active Task
-- Final visual audit and polish of the "High-Tech Workbench" aesthetic.
+- Experience detail refactor complete; awaiting review and any follow-up visual polish.
 
 ## Progress
 - [x] Created `src/lib/data.ts` and core pages.
@@ -13,6 +13,14 @@
 - [x] Updated pages to use workbench classes.
 - [x] Integrated profile picture.
 - [x] Updated low-contrast text.
+- [x] Added `slug`, locations, and concise role summaries to experience data.
+- [x] Refactored `/experience` into a timeline overview linking to company detail pages.
+- [x] Added `/experience/[slug]` role timeline pages with related projects.
+- [x] Cross-linked project detail pages back to related company experience.
+- [x] Made experience stints boomerang-safe by deriving non-contiguous tenure groups from role date ranges.
+- [x] Added `/education` page with academic background, coursework chips, certifications, and related capstone.
+- [x] Upgraded certifications JSON with issuer/date/credentialUrl metadata and added education `relatedProjectSlug`.
+- [x] Added Education to navigation, home page card grid, and Campus Beat reverse cross-link.
 
 ## Pending Items / Bugs
 - [x] Final visual audit of all pages for consistency (spacing/padding).
