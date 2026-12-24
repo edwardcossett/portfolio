@@ -43,8 +43,8 @@ A portfolio website for Edward Cossett, showcasing expertise in Agentic Ops, AI 
 
 ### 5. Education & Credentials
 - **Route:** `/education` (nav label "Education"), linked from the home page card grid.
-- **Content:** `education` (institution, degree, dates, coursework) and `certifications` (name, issuer, date, optional credential URL) from `resume_data.json`.
-- **Design:** Workbench cards for academic background with coursework chips, certification rows with issuer metadata and conditional verify links, and a related capstone project card.
+- **Content:** `education` (institution, degree, dates, program URL, program summary, coursework) and `certifications` (name, issuer, date, optional credential URL) from `resume_data.json`.
+- **Design:** Workbench cards for academic background with program summary and external program link, coursework chips, certification rows with issuer metadata and conditional verify links, and a related capstone project card.
 - **Cross-Linking:** The education page links to the Campus Beat capstone project via `education.relatedProjectSlug`; the project detail page links back to `/education` via a "Related Education" section.
 
 ### 6. Contact & Footer

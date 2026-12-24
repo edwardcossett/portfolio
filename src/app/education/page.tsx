@@ -39,6 +39,26 @@ export default function Education() {
               {education.degree}
             </p>
 
+            {education.programSummary && (
+              <p className="text-base leading-relaxed text-[var(--text-muted)] mt-4">
+                {education.programSummary}
+              </p>
+            )}
+
+            {education.programUrl && (
+              <div className="mt-4">
+                <a
+                  href={education.programUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="workbench-action"
+                >
+                  View Cyber Engineering Program
+                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              </div>
+            )}
+
             {education.coursework.length > 0 && (
               <div className="mt-6">
                 <h4 className="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)] mb-3">

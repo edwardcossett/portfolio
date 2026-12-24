@@ -283,6 +283,8 @@
     "institution": "Louisiana Tech University",
     "degree": "Bachelor of Science (BS), Cyber Engineering",
     "dates": "September 2014 - May 2019",
+    "programUrl": "https://www.latech.edu/academics/degrees-programs/engineering-science/cyber-engineering-bs.php",
+    "programSummary": "Louisiana Tech's Cyber Engineering program—the first of its kind in the nation—combines engineering, computer science, and mathematics with hands-on cybersecurity to teach students how to design, secure, and defend complex systems. The ABET-accredited curriculum also covers the ethical, social, and political dimensions of cybersecurity.",
     "relatedProjectSlug": "campus-beat-capstone-project",
     "coursework": [
       "Computer Network Security",

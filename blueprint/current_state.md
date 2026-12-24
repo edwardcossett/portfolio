@@ -21,6 +21,7 @@
 - [x] Added `/education` page with academic background, coursework chips, certifications, and related capstone.
 - [x] Upgraded certifications JSON with issuer/date/credentialUrl metadata and added education `relatedProjectSlug`.
 - [x] Added Education to navigation, home page card grid, and Campus Beat reverse cross-link.
+- [x] Added Cyber Engineering program summary and external program link to education data and page.
 
 ## Pending Items / Bugs
 - [x] Final visual audit of all pages for consistency (spacing/padding).

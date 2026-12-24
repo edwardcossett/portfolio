@@ -54,6 +54,8 @@ export type ResumeData = {
     institution: string;
     degree: string;
     dates: string;
+    programUrl?: string;
+    programSummary?: string;
     relatedProjectSlug?: string;
     coursework: string[];
   };
